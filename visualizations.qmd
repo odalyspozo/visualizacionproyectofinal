@@ -1,0 +1,44 @@
+---
+title: "Análisis y Visualizaciones"
+format: html
+---
+
+## Pregunta 1: ¿Cómo influye la nota final en la deserción?
+
+Se utilizó un gráfico tipo boxplot para comparar la distribución de notas entre estudiantes que desertan y los que no.
+
+### Interpretación
+
+Los estudiantes que desertan presentan, en promedio, notas más bajas.
+
+### Conclusión
+
+Existe una relación directa entre bajo rendimiento académico y deserción.
+
+---
+
+## Pregunta 2: ¿Cómo influyen las faltas en la deserción?
+
+Se utilizó un gráfico tipo boxplot para analizar la relación entre faltas y deserción.
+
+### Interpretación
+
+Los estudiantes con mayor número de faltas tienden a desertar más.
+
+### Conclusión
+
+La asistencia es un factor clave en la permanencia académica.
+
+---
+
+## Pregunta 3: ¿Cuál es la proporción de deserción?
+
+Se utilizó un gráfico de barras o circular para mostrar la proporción de estudiantes que desertan frente a los que no.
+
+### Interpretación
+
+Se observa el porcentaje de estudiantes que abandonan sus estudios.
+
+### Conclusión
+
+La deserción representa un problema significativo que requiere atención.

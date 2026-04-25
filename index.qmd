@@ -1,0 +1,53 @@
+---
+title: "Deserción Estudiantil"
+author: "Odalys Pozo"
+format: html
+---
+
+# 📊 Análisis de Deserción Estudiantil
+
+## Introducción
+La deserción estudiantil es un problema crítico en la educación superior que afecta la continuidad académica.
+
+## Problema
+Muchos estudiantes abandonan sus estudios debido a bajo rendimiento académico y falta de asistencia.
+
+## Objetivo
+Analizar la deserción estudiantil mediante visualización de datos.
+
+## Preguntas analíticas
+- ¿Cómo influye la nota final?
+- ¿Cómo influyen las faltas?
+- ¿Cuál es la proporción de deserción?
+
+## Dataset
+El dataset incluye:
+- Nota final
+- Faltas
+- Aprobado
+- Retirado
+
+# 🧠 Aplicación del Modelo de Munzner
+
+## 1. Problema
+Analizar la deserción estudiantil.
+
+## 2. Datos y tareas
+Se prepararon los datos mediante limpieza, creación de deserción y cálculo de faltas_total.
+
+## 3. Representación
+Uso de boxplots y gráficos de proporción.
+
+## 4. Diseño
+Visualizaciones organizadas por preguntas analíticas.
+
+## Aplicación paso a paso
+1. Definir problema  
+2. Preparar datos  
+3. Crear variables  
+4. Visualizar  
+5. Interpretar  
+
+## Navegación
+- [Limpieza de datos](data_cleaning.qmd)
+- [Visualizaciones](visualizations.qmd)

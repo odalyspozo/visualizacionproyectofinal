@@ -1,0 +1,156 @@
+[
+  {
+    "objectID": "visualizations.html",
+    "href": "visualizations.html",
+    "title": "Análisis y Visualizaciones",
+    "section": "",
+    "text": "Se utilizó un gráfico tipo boxplot para comparar la distribución de notas entre estudiantes que desertan y los que no.\n\n\nLos estudiantes que desertan presentan, en promedio, notas más bajas.\n\n\n\nExiste una relación directa entre bajo rendimiento académico y deserción."
+  },
+  {
+    "objectID": "visualizations.html#pregunta-1-cómo-influye-la-nota-final-en-la-deserción",
+    "href": "visualizations.html#pregunta-1-cómo-influye-la-nota-final-en-la-deserción",
+    "title": "Análisis y Visualizaciones",
+    "section": "",
+    "text": "Se utilizó un gráfico tipo boxplot para comparar la distribución de notas entre estudiantes que desertan y los que no.\n\n\nLos estudiantes que desertan presentan, en promedio, notas más bajas.\n\n\n\nExiste una relación directa entre bajo rendimiento académico y deserción."
+  },
+  {
+    "objectID": "visualizations.html#pregunta-2-cómo-influyen-las-faltas-en-la-deserción",
+    "href": "visualizations.html#pregunta-2-cómo-influyen-las-faltas-en-la-deserción",
+    "title": "Análisis y Visualizaciones",
+    "section": "Pregunta 2: ¿Cómo influyen las faltas en la deserción?",
+    "text": "Pregunta 2: ¿Cómo influyen las faltas en la deserción?\nSe utilizó un gráfico tipo boxplot para analizar la relación entre faltas y deserción.\n\nInterpretación\nLos estudiantes con mayor número de faltas tienden a desertar más.\n\n\nConclusión\nLa asistencia es un factor clave en la permanencia académica."
+  },
+  {
+    "objectID": "visualizations.html#pregunta-3-cuál-es-la-proporción-de-deserción",
+    "href": "visualizations.html#pregunta-3-cuál-es-la-proporción-de-deserción",
+    "title": "Análisis y Visualizaciones",
+    "section": "Pregunta 3: ¿Cuál es la proporción de deserción?",
+    "text": "Pregunta 3: ¿Cuál es la proporción de deserción?\nSe utilizó un gráfico de barras o circular para mostrar la proporción de estudiantes que desertan frente a los que no.\n\nInterpretación\nSe observa el porcentaje de estudiantes que abandonan sus estudios.\n\n\nConclusión\nLa deserción representa un problema significativo que requiere atención."
+  },
+  {
+    "objectID": "data_cleaning.html",
+    "href": "data_cleaning.html",
+    "title": "Limpieza de datos",
+    "section": "",
+    "text": "import pandas as pd df = pd.read_excel(“DATASET UNIANDES.xlsx”) df.head() Exploración\nSe revisaron tipos de datos y valores.\nLimpieza\nSe corrigieron inconsistencias en variables.\nCreación de deserción import numpy as np df[“desercion”] = np.where( (df[“retirado”] == “T”) | (df[“aprobado”] == “False”), 1, 0 ) Cálculo de faltas_total df[“faltas_total”] = df[[“faltas”,“faltas2”,“faltas3”,“faltas4”]].sum(axis=1) Resultado\nDataset listo para análisis."
+  },
+  {
+    "objectID": "data_cleaning.html#carga",
+    "href": "data_cleaning.html#carga",
+    "title": "Limpieza de datos",
+    "section": "",
+    "text": "import pandas as pd df = pd.read_excel(“DATASET UNIANDES.xlsx”) df.head() Exploración\nSe revisaron tipos de datos y valores.\nLimpieza\nSe corrigieron inconsistencias en variables.\nCreación de deserción import numpy as np df[“desercion”] = np.where( (df[“retirado”] == “T”) | (df[“aprobado”] == “False”), 1, 0 ) Cálculo de faltas_total df[“faltas_total”] = df[[“faltas”,“faltas2”,“faltas3”,“faltas4”]].sum(axis=1) Resultado\nDataset listo para análisis."
+  },
+  {
+    "objectID": "data_cleaning.html#markdown",
+    "href": "data_cleaning.html#markdown",
+    "title": "Limpieza de datos",
+    "section": "```markdown",
+    "text": "```markdown\ntitle: “Visualizaciones” author: “Odalys Pozo” format: html —"
+  },
+  {
+    "objectID": "data_cleaning.html#nota-vs-deserción",
+    "href": "data_cleaning.html#nota-vs-deserción",
+    "title": "Limpieza de datos",
+    "section": "1. Nota vs Deserción",
+    "text": "1. Nota vs Deserción\n\n\nInterpretación\nLos estudiantes con menor nota presentan mayor deserción.\n\n\nConclusión\nEl rendimiento académico influye directamente en la permanencia."
+  },
+  {
+    "objectID": "data_cleaning.html#faltas-vs-deserción",
+    "href": "data_cleaning.html#faltas-vs-deserción",
+    "title": "Limpieza de datos",
+    "section": "2. Faltas vs Deserción",
+    "text": "2. Faltas vs Deserción\n\n\nInterpretación\nMás faltas implican mayor probabilidad de abandono.\n\n\nConclusión\nLa asistencia es clave en la permanencia."
+  },
+  {
+    "objectID": "data_cleaning.html#proporción-de-deserción",
+    "href": "data_cleaning.html#proporción-de-deserción",
+    "title": "Limpieza de datos",
+    "section": "3. Proporción de deserción",
+    "text": "3. Proporción de deserción\n\n\nInterpretación\nSe observa la proporción de estudiantes que desertan.\n\n\nConclusión\nLa deserción es un problema significativo."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Deserción Estudiantil",
+    "section": "",
+    "text": "La deserción estudiantil es un problema crítico en la educación superior que afecta la continuidad académica.\n\n\n\nMuchos estudiantes abandonan sus estudios debido a bajo rendimiento académico y falta de asistencia.\n\n\n\nAnalizar la deserción estudiantil mediante visualización de datos.\n\n\n\n\n¿Cómo influye la nota final?\n¿Cómo influyen las faltas?\n¿Cuál es la proporción de deserción?\n\n\n\n\nEl dataset incluye: - Nota final - Faltas - Aprobado - Retirado"
+  },
+  {
+    "objectID": "index.html#introducción",
+    "href": "index.html#introducción",
+    "title": "Deserción Estudiantil",
+    "section": "",
+    "text": "La deserción estudiantil es un problema crítico en la educación superior que afecta la continuidad académica."
+  },
+  {
+    "objectID": "index.html#problema",
+    "href": "index.html#problema",
+    "title": "Deserción Estudiantil",
+    "section": "",
+    "text": "Muchos estudiantes abandonan sus estudios debido a bajo rendimiento académico y falta de asistencia."
+  },
+  {
+    "objectID": "index.html#objetivo",
+    "href": "index.html#objetivo",
+    "title": "Deserción Estudiantil",
+    "section": "",
+    "text": "Analizar la deserción estudiantil mediante visualización de datos."
+  },
+  {
+    "objectID": "index.html#preguntas-analíticas",
+    "href": "index.html#preguntas-analíticas",
+    "title": "Deserción Estudiantil",
+    "section": "",
+    "text": "¿Cómo influye la nota final?\n¿Cómo influyen las faltas?\n¿Cuál es la proporción de deserción?"
+  },
+  {
+    "objectID": "index.html#dataset",
+    "href": "index.html#dataset",
+    "title": "Deserción Estudiantil",
+    "section": "",
+    "text": "El dataset incluye: - Nota final - Faltas - Aprobado - Retirado"
+  },
+  {
+    "objectID": "index.html#problema-1",
+    "href": "index.html#problema-1",
+    "title": "Deserción Estudiantil",
+    "section": "1. Problema",
+    "text": "1. Problema\nAnalizar la deserción estudiantil."
+  },
+  {
+    "objectID": "index.html#datos-y-tareas",
+    "href": "index.html#datos-y-tareas",
+    "title": "Deserción Estudiantil",
+    "section": "2. Datos y tareas",
+    "text": "2. Datos y tareas\nSe prepararon los datos mediante limpieza, creación de deserción y cálculo de faltas_total."
+  },
+  {
+    "objectID": "index.html#representación",
+    "href": "index.html#representación",
+    "title": "Deserción Estudiantil",
+    "section": "3. Representación",
+    "text": "3. Representación\nUso de boxplots y gráficos de proporción."
+  },
+  {
+    "objectID": "index.html#diseño",
+    "href": "index.html#diseño",
+    "title": "Deserción Estudiantil",
+    "section": "4. Diseño",
+    "text": "4. Diseño\nVisualizaciones organizadas por preguntas analíticas."
+  },
+  {
+    "objectID": "index.html#aplicación-paso-a-paso",
+    "href": "index.html#aplicación-paso-a-paso",
+    "title": "Deserción Estudiantil",
+    "section": "Aplicación paso a paso",
+    "text": "Aplicación paso a paso\n\nDefinir problema\n\nPreparar datos\n\nCrear variables\n\nVisualizar\n\nInterpretar"
+  },
+  {
+    "objectID": "index.html#navegación",
+    "href": "index.html#navegación",
+    "title": "Deserción Estudiantil",
+    "section": "Navegación",
+    "text": "Navegación\n\nLimpieza de datos\nVisualizaciones"
+  }
+]

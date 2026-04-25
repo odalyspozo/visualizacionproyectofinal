@@ -1,0 +1,82 @@
+---
+title: "Limpieza de datos"
+author: "Odalys Pozo"
+format: html
+---
+
+# 🔧 Preparación de datos
+
+## Carga
+
+```{python}
+import pandas as pd
+df = pd.read_excel("DATASET UNIANDES.xlsx")
+df.head()
+Exploración
+
+Se revisaron tipos de datos y valores.
+
+Limpieza
+
+Se corrigieron inconsistencias en variables.
+
+Creación de deserción
+import numpy as np
+df["desercion"] = np.where(
+    (df["retirado"] == "T") | (df["aprobado"] == "False"),
+    1,
+    0
+)
+Cálculo de faltas_total
+df["faltas_total"] = df[["faltas","faltas2","faltas3","faltas4"]].sum(axis=1)
+Resultado
+
+Dataset listo para análisis.
+
+
+---
+
+# 📄 4. `visualizations.qmd`
+
+```markdown
+---
+title: "Visualizaciones"
+author: "Odalys Pozo"
+format: html
+---
+
+# 📊 Análisis de datos
+
+## 1. Nota vs Deserción
+
+![](graph01.PNG)
+
+### Interpretación
+Los estudiantes con menor nota presentan mayor deserción.
+
+### Conclusión
+El rendimiento académico influye directamente en la permanencia.
+
+---
+
+## 2. Faltas vs Deserción
+
+![](graph02.PNG)
+
+### Interpretación
+Más faltas implican mayor probabilidad de abandono.
+
+### Conclusión
+La asistencia es clave en la permanencia.
+
+---
+
+## 3. Proporción de deserción
+
+![](graph03.PNG)
+
+### Interpretación
+Se observa la proporción de estudiantes que desertan.
+
+### Conclusión
+La deserción es un problema significativo.

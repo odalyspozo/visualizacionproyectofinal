@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Deserción Estudiantil"
+  navbar:
+    left:
+      - text: Inicio
+        href: index.qmd
+      - text: Limpieza de datos
+        href: data_cleaning.qmd
+      - text: Visualizaciones
+        href: visualizations.qmd
+  page-footer:
+    center: "Autor: Odalys Pozo"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: right
+    code-fold: true
+    smooth-scroll: true
+    page-layout: full
